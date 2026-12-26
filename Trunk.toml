@@ -1,0 +1,9 @@
+[build]
+public_url = "/pack-fit/"
+filehash = false
+locked = true
+pattern_script = '<script type="module" src="/pack-fit/boot.js"></script>'
+[[hooks]]
+stage = "post_build"
+command = "python"
+command_arguments = ["tools/clean_build.py"]

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1016">
+<title>pack-fit · 기내 수하물 체크</title>
+<link data-trunk rel="rust" data-wasm-opt="0">
+<link data-trunk rel="copy-file" href="boot.js">
+<link data-trunk rel="css" href="style.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<header><div class="brand"><svg viewBox="0 0 36 36"><path fill="currentColor" d="M2 15 34 3 23 34l-6-12L29 8 13 20zM13 23l3 3-4 5z"/></svg>pack-fit</div><span class="subtitle">기내 수하물 체크</span><nav id="actions"></nav></header>
+<main>
+<aside id="settings" class="desktop"></aside>
+<section id="stage" class="card">
+<div class="bar" id="views"></div>
+<div id="scene"><canvas id="gl"></canvas><canvas id="overlay" aria-label="가방 내부 배치"></canvas><div id="mode"></div></div>
+<div class="bar" id="camera"></div>
+</section>
+<section class="card desktop" id="palette"></section>
+<section id="status" aria-live="polite"></section>
+<section class="card" id="metrics"></section>
+<section class="card desktop" id="packed"></section>
+<nav id="tabs"></nav>
+</main>
+<footer><span>일반 기준 추정치 · 탑승 전 항공사 규정 확인</span><span>PACK-FIT &nbsp; / &nbsp; CARRY-ON CHECK</span></footer>
+<dialog id="modal"></dialog>
+<div role="status" id="toast"></div>
+</body>
+</html>
